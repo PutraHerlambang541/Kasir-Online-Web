@@ -1,0 +1,9 @@
+node_modules/
+.env
+public/uploads/products/*
+public/uploads/logos/*
+public/uploads/testimoni/*
+!public/uploads/products/.gitkeep
+!public/uploads/logos/.gitkeep
+!public/uploads/testimoni/.gitkeep
+*.log
